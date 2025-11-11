@@ -1,0 +1,5 @@
+# Dependencias del proyecto
+Django==4.2.26
+asgiref==3.10.0
+sqlparse==0.5.3
+typing-extensions==4.15.0
